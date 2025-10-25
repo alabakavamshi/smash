@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Badminton Blitz - Player</title>
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-storage.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-check.js"></script>
+  <script>
+    // Replace with your Firebase project's configuration
+    const firebaseConfig = {
+     apiKey: 'AIzaSyBPKl7Um23KOMXv1vNUlYdIkELRjUcRY58',
+    appId: '1:427126638951:web:502d94fa05d2d9d3ca47c2',
+    messagingSenderId: '427126638951',
+    projectId: 'game-39b8e',
+    authDomain: 'game-39b8e.firebaseapp.com',
+    storageBucket: 'game-39b8e.firebasestorage.app',
+    measurementId: 'G-3E70B016BT',
+    };
+    // Initialize Firebase
+    firebase.initializeApp(firebaseConfig);
+    // Initialize App Check with reCAPTCHA v3
+    const appCheck = firebase.appCheck();
+    appCheck.activate('your-recaptcha-site-key', true);
+  </script>
+</head>
+<body>
+  <script src="/flutter.js" defer></script>
+</body>
+</html>
